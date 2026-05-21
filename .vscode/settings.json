@@ -1,3 +1,4 @@
 {
-  "python.defaultInterpreterPath": "D:\\Academy\\Machinelearning\\Pyproject\\FashionMNIST_Project\\Fashion.venv\\Scripts\\python.exe"
+  "python.defaultInterpreterPath": "D:\\Academy\\Machinelearning\\Pyproject\\FashionMNIST_Project\\Fashion.venv\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true
 }
